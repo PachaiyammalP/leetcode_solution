@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0234-palindrome-linked-list) |
 | [0460-lfu-cache](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0460-lfu-cache) |
+| [0707-design-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0303-range-sum-query-immutable) |
 | [0460-lfu-cache](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0460-lfu-cache) |
+| [0707-design-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0901-online-stock-span) |
 ## Divide and Conquer
 |  |
