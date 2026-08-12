@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0002-add-two-numbers) |
 | [0263-ugly-number](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0342-power-of-four) |
 | [0728-self-dividing-numbers](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0728-self-dividing-numbers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PachaiyammalP/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/PachaiyammalP/leetcode_solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/PachaiyammalP/leetcode_solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Queue
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/PachaiyammalP/leetcode_solution/tree/master/0342-power-of-four) |
 ## Stack
 |  |
 | ------- |
